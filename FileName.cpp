@@ -1,4 +1,4 @@
-#include <iostream>
+ï»¿#include <iostream>
 #include <ctime>
 #include <cstdlib>
 void swap_values()
@@ -11,13 +11,13 @@ void swap_values()
 	std::cout << "num2 = ";
 	std::cin >> num2;
 
-	std::cout << "Íà÷àëüíûé num1 = " << num1 << std::endl;
-	std::cout << "Íà÷àëüíûé num2 = " << num2 << std::endl;
+	std::cout << "ÐÐ°Ñ‡Ð°Ð»ÑŒÐ½Ñ‹Ð¹ num1 = " << num1 << std::endl;
+	std::cout << "ÐÐ°Ñ‡Ð°Ð»ÑŒÐ½Ñ‹Ð¹ num2 = " << num2 << std::endl;
 
 	std::swap(num1, num2);
 
-	std::cout << "Ïåðåìåùåííûé num1 = " << num1 << std::endl;
-	std::cout << "Ïåðåìåùåííûé num2 = " << num2 << std::endl;
+	std::cout << "ÐŸÐµÑ€ÐµÐ¼ÐµÑ‰ÐµÐ½Ð½Ñ‹Ð¹ num1 = " << num1 << std::endl;
+	std::cout << "ÐŸÐµÑ€ÐµÐ¼ÐµÑ‰ÐµÐ½Ð½Ñ‹Ð¹ num2 = " << num2 << std::endl;
 }
 void num_to_char()
 {
@@ -35,7 +35,7 @@ void odd_num()
 	std::cout << "num = ";
 	std::cin >> num;
 
-	num % 2 == 0 ? std::cout << "×åòíîå" << std::endl : std::cout << "Íå÷åòíîå" << std::endl;
+	num % 2 == 0 ? std::cout << "Ð§ÐµÑ‚Ð½Ð¾Ðµ" << std::endl : std::cout << "ÐÐµÑ‡ÐµÑ‚Ð½Ð¾Ðµ" << std::endl;
 }
 void palindrom()
 {
@@ -51,60 +51,60 @@ void palindrom()
 
 	if (first == last && second == third)
 	{
-		std::cout << "Ïàëèíäðîì" << std::endl;
+		std::cout << "ÐŸÐ°Ð»Ð¸Ð½Ð´Ñ€Ð¾Ð¼" << std::endl;
 	}
 	else
 	{
-		std::cout << "Íå ïàëèíäðîì" << std::endl;
+		std::cout << "ÐÐµ Ð¿Ð°Ð»Ð¸Ð½Ð´Ñ€Ð¾Ð¼" << std::endl;
 	}
 }
 void month()
 {
 	int month = 0;
 
-	std::cout << "Ââåäèòå ìåñÿö (1-12): ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð¼ÐµÑÑÑ† (1-12): ";
 	std::cin >> month;
 
 	switch (month)
 	{
 		case 1:
-			std::cout << "ßíâàðü" << std::endl;
+			std::cout << "Ð¯Ð½Ð²Ð°Ñ€ÑŒ" << std::endl;
 			break;
 		case 2:
-			std::cout << "Ôåâðàëü" << std::endl;
+			std::cout << "Ð¤ÐµÐ²Ñ€Ð°Ð»ÑŒ" << std::endl;
 			break;
 		case 3:
-			std::cout << "Ìàðò" << std::endl;
+			std::cout << "ÐœÐ°Ñ€Ñ‚" << std::endl;
 			break;
 		case 4:
-			std::cout << "Àïðåëü" << std::endl;
+			std::cout << "ÐÐ¿Ñ€ÐµÐ»ÑŒ" << std::endl;
 			break;
 		case 5:
-			std::cout << "Ìàé" << std::endl;
+			std::cout << "ÐœÐ°Ð¹" << std::endl;
 			break;
 		case 6:
-			std::cout << "Èþíü" << std::endl;
+			std::cout << "Ð˜ÑŽÐ½ÑŒ" << std::endl;
 			break;
 		case 7:
-			std::cout << "Èþëü" << std::endl;
+			std::cout << "Ð˜ÑŽÐ»ÑŒ" << std::endl;
 			break;
 		case 8:
-			std::cout << "Àâãóñò" << std::endl;
+			std::cout << "ÐÐ²Ð³ÑƒÑÑ‚" << std::endl;
 			break;
 		case 9:
-			std::cout << "Ñåíòÿáðü" << std::endl;
+			std::cout << "Ð¡ÐµÐ½Ñ‚ÑÐ±Ñ€ÑŒ" << std::endl;
 			break;
 		case 10:
-			std::cout << "Îêòÿáðü" << std::endl;
+			std::cout << "ÐžÐºÑ‚ÑÐ±Ñ€ÑŒ" << std::endl;
 			break;
 		case 11:
-			std::cout << "Íîÿáðü" << std::endl;
+			std::cout << "ÐÐ¾ÑÐ±Ñ€ÑŒ" << std::endl;
 			break;
 		case 12:
-			std::cout << "Äåêàáðü" << std::endl;
+			std::cout << "Ð”ÐµÐºÐ°Ð±Ñ€ÑŒ" << std::endl;
 			break;
 		default:
-			std::cout << "Íåêîððåêòíûé ââîä ìåñÿöà" << std::endl;
+			std::cout << "ÐÐµÐºÐ¾Ñ€Ñ€ÐµÐºÑ‚Ð½Ñ‹Ð¹ Ð²Ð²Ð¾Ð´ Ð¼ÐµÑÑÑ†Ð°" << std::endl;
 			break;
 	}
 }
@@ -112,7 +112,7 @@ void month_season()
 {
 	int month = 0;
 
-	std::cout << "Ââåäèòå ìåñÿö (1-12): ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð¼ÐµÑÑÑ† (1-12): ";
 	std::cin >> month;
 
 	switch (month)
@@ -120,25 +120,25 @@ void month_season()
 		case 12:
 		case 1:
 		case 2:
-			std::cout << "Çèìà" << std::endl;
+			std::cout << "Ð—Ð¸Ð¼Ð°" << std::endl;
 			break;
 		case 3:
 		case 4:
 		case 5:
-			std::cout << "Âåñíà" << std::endl;
+			std::cout << "Ð’ÐµÑÐ½Ð°" << std::endl;
 			break;
 		case 6:
 		case 7:
 		case 8:
-			std::cout << "Ëåòî" << std::endl;
+			std::cout << "Ð›ÐµÑ‚Ð¾" << std::endl;
 			break;
 		case 9:
 		case 10:
 		case 11:
-			std::cout << "Îñåíü" << std::endl;
+			std::cout << "ÐžÑÐµÐ½ÑŒ" << std::endl;
 			break;
 		default:
-			std::cout << "Íåêîððåêòíûé ââîä ìåñÿöà" << std::endl;
+			std::cout << "ÐÐµÐºÐ¾Ñ€Ñ€ÐµÐºÑ‚Ð½Ñ‹Ð¹ Ð²Ð²Ð¾Ð´ Ð¼ÐµÑÑÑ†Ð°" << std::endl;
 			break;
 	}
 }
@@ -153,29 +153,29 @@ void guess_number()
 
 	do
 	{
-		std::cout << "Îòãàäàéòå ÷èñëî îò 0 äî " << max_number << ": ";
+		std::cout << "ÐžÑ‚Ð³Ð°Ð´Ð°Ð¹Ñ‚Ðµ Ñ‡Ð¸ÑÐ»Ð¾ Ð¾Ñ‚ 0 Ð´Ð¾ " << max_number << ": ";
 		std::cin >> guess;
 
 		if (secret_number < guess)
 		{
-			std::cout << "Ñåêðåòíîå ÷èñëî ìåíüøå" << std::endl;
+			std::cout << "Ð¡ÐµÐºÑ€ÐµÑ‚Ð½Ð¾Ðµ Ñ‡Ð¸ÑÐ»Ð¾ Ð¼ÐµÐ½ÑŒÑˆÐµ" << std::endl;
 		}
 		else if (secret_number > guess)
 		{
-			std::cout << "Ñåêðåòíîå ÷èñëî áîëüøå" << std::endl;
+			std::cout << "Ð¡ÐµÐºÑ€ÐµÑ‚Ð½Ð¾Ðµ Ñ‡Ð¸ÑÐ»Ð¾ Ð±Ð¾Ð»ÑŒÑˆÐµ" << std::endl;
 		}
 
 		++attempts;
 	} while (guess != secret_number);
 
-	std::cout << "Âû óãàäàëè, çàíÿëî " << attempts << " ïîïûòîê" << std::endl;
+	std::cout << "Ð’Ñ‹ ÑƒÐ³Ð°Ð´Ð°Ð»Ð¸, Ð·Ð°Ð½ÑÐ»Ð¾ " << attempts << " Ð¿Ð¾Ð¿Ñ‹Ñ‚Ð¾Ðº" << std::endl;
 	std::cout << secret_number << std::endl;
 }
 void number_digits_counter()
 {
 	int number = 0;
 
-	std::cout << "Ââåäèòå ÷èñëî: ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ‡Ð¸ÑÐ»Ð¾: ";
 	std::cin >> number;
 
 	int digits_count = 1;
@@ -186,13 +186,13 @@ void number_digits_counter()
 		++digits_count;
 	}
 
-	std::cout << "Ðàçðÿäîâ: " << digits_count << std::endl;
+	std::cout << "Ð Ð°Ð·Ñ€ÑÐ´Ð¾Ð²: " << digits_count << std::endl;
 }
 void count_factorial()
 {
 	double number = 0;
 
-	std::cout << "Ââåäèòå ÷èñëî äëÿ ôàêòîðèàëà: ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ‡Ð¸ÑÐ»Ð¾ Ð´Ð»Ñ Ñ„Ð°ÐºÑ‚Ð¾Ñ€Ð¸Ð°Ð»Ð°: ";
 	std::cin >> number;
 
 	double factorial = 1;
@@ -202,7 +202,41 @@ void count_factorial()
 		factorial *= i;
 	}
 
-	std::cout << "Ôàêòîðèàë ÷èñëà " << number << ": " << factorial << std::endl;
+	std::cout << "Ð¤Ð°ÐºÑ‚Ð¾Ñ€Ð¸Ð°Ð» Ñ‡Ð¸ÑÐ»Ð° " << number << ": " << factorial << std::endl;
+}
+void is_number_normal()
+{
+	int number = 0;
+
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ‡Ð¸ÑÐ»Ð¾: ";
+	std::cin >> number;
+
+	bool number_is_natural = true;
+
+	for (int i = 2; i <= sqrt(number); ++i)
+	{
+		if (number == 1) break;
+		if (i == number || i == 0 || i == 1) continue;
+
+		if (number % i == 0)
+		{
+			number_is_natural = false;
+			break;
+		}
+	}
+
+	if (number_is_natural && number != 1)
+	{
+		std::cout << "Ð§Ð¸ÑÐ»Ð¾ Ð¿Ñ€Ð¾ÑÑ‚Ð¾Ðµ" << std::endl;
+	}
+	else if (number == 1)
+	{
+		std::cout << "1 - Ð½Ðµ Ð¿Ñ€Ð¾ÑÑ‚Ð¾Ðµ Ð¸ Ð½Ðµ ÑÐ¾ÑÑ‚Ð°Ð²Ð½Ð¾Ðµ" << std::endl;
+	}
+	else
+	{
+		std::cout << "Ð§Ð¸ÑÐ»Ð¾ ÑÐ¾ÑÑ‚Ð°Ð²Ð½Ð¾Ðµ" << std::endl;
+	}
 }
 void load_interface()
 {
@@ -210,18 +244,19 @@ void load_interface()
 	{
 		int choice = 0;
 
-		std::cout << "Âûáåðèòå ïóíêò ìåíþ:" << "\n";
+		std::cout << "Ð’Ñ‹Ð±ÐµÑ€Ð¸Ñ‚Ðµ Ð¿ÑƒÐ½ÐºÑ‚ Ð¼ÐµÐ½ÑŽ:" << "\n";
 
-		std::cout << "0: Âûõîä" << "\n";
-		std::cout << "1: Ïîìåíÿòü çíà÷åíèå äâóõ ïåðåìåííûõ" << "\n";
-		std::cout << "2: Ïî íîìåðó âûâåñòè ñèìâîë" << "\n";
-		std::cout << "3: ×åòíîå ÷èñëî èëè íåò" << "\n";
-		std::cout << "4: ×èñëî ïàëèíäðîì èëè íåò" << "\n";
-		std::cout << "5: Ïî íîìåðó âûâåñòè ìåñÿö" << "\n";
-		std::cout << "6: Ïî íîìåðó ìåñÿöà âûâåñòè ñåçîí" << "\n";
-		std::cout << "7: Îòãàäàòü ðàíäîìíîå ÷èñëî" << "\n";
-		std::cout << "8: Ïîñ÷èòàòü ðàçðÿäû ó ÷èñëà" << "\n";
-		std::cout << "9: Ïîñ÷èòàòü ôàêòîðèàë ÷èñëà" << "\n";
+		std::cout << "0: Ð’Ñ‹Ñ…Ð¾Ð´" << "\n";
+		std::cout << "1: ÐŸÐ¾Ð¼ÐµÐ½ÑÑ‚ÑŒ Ð·Ð½Ð°Ñ‡ÐµÐ½Ð¸Ðµ Ð´Ð²ÑƒÑ… Ð¿ÐµÑ€ÐµÐ¼ÐµÐ½Ð½Ñ‹Ñ…" << "\n";
+		std::cout << "2: ÐŸÐ¾ Ð½Ð¾Ð¼ÐµÑ€Ñƒ Ð²Ñ‹Ð²ÐµÑÑ‚Ð¸ ÑÐ¸Ð¼Ð²Ð¾Ð»" << "\n";
+		std::cout << "3: Ð§ÐµÑ‚Ð½Ð¾Ðµ Ñ‡Ð¸ÑÐ»Ð¾ Ð¸Ð»Ð¸ Ð½ÐµÑ‚" << "\n";
+		std::cout << "4: Ð§Ð¸ÑÐ»Ð¾ Ð¿Ð°Ð»Ð¸Ð½Ð´Ñ€Ð¾Ð¼ Ð¸Ð»Ð¸ Ð½ÐµÑ‚" << "\n";
+		std::cout << "5: ÐŸÐ¾ Ð½Ð¾Ð¼ÐµÑ€Ñƒ Ð²Ñ‹Ð²ÐµÑÑ‚Ð¸ Ð¼ÐµÑÑÑ†" << "\n";
+		std::cout << "6: ÐŸÐ¾ Ð½Ð¾Ð¼ÐµÑ€Ñƒ Ð¼ÐµÑÑÑ†Ð° Ð²Ñ‹Ð²ÐµÑÑ‚Ð¸ ÑÐµÐ·Ð¾Ð½" << "\n";
+		std::cout << "7: ÐžÑ‚Ð³Ð°Ð´Ð°Ñ‚ÑŒ Ñ€Ð°Ð½Ð´Ð¾Ð¼Ð½Ð¾Ðµ Ñ‡Ð¸ÑÐ»Ð¾" << "\n";
+		std::cout << "8: ÐŸÐ¾ÑÑ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ Ñ€Ð°Ð·Ñ€ÑÐ´Ñ‹ Ñƒ Ñ‡Ð¸ÑÐ»Ð°" << "\n";
+		std::cout << "9: ÐŸÐ¾ÑÑ‡Ð¸Ñ‚Ð°Ñ‚ÑŒ Ñ„Ð°ÐºÑ‚Ð¾Ñ€Ð¸Ð°Ð» Ñ‡Ð¸ÑÐ»Ð°" << "\n";
+		std::cout << "10: ÐžÐ¿Ñ€ÐµÐ´ÐµÐ»Ð¸Ñ‚ÑŒ Ñ‡Ð¸ÑÐ»Ð¾ Ð¿Ñ€Ð¾ÑÑ‚Ð¾Ðµ Ð¸Ð»Ð¸ ÑÐ¾ÑÑ‚Ð°Ð²Ð½Ð¾Ðµ" << "\n";
 
 		std::cout.flush();
 
@@ -230,7 +265,7 @@ void load_interface()
 		switch (choice)
 		{
 			case 0:
-				std::cout << "Âûõîä..." << std::endl;
+				std::cout << "Ð’Ñ‹Ñ…Ð¾Ð´..." << std::endl;
 				return;
 			case 1:
 				swap_values();
@@ -259,47 +294,20 @@ void load_interface()
 			case 9:
 				count_factorial();
 				break;
+			case 10:
+				is_number_normal();
+				break;
 			default:
-				std::cout << "Ââåäèòå ïðàâèëüíûé âûáîð" << std::endl;
+				std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð¿Ñ€Ð°Ð²Ð¸Ð»ÑŒÐ½Ñ‹Ð¹ Ð²Ñ‹Ð±Ð¾Ñ€" << std::endl;
 				break;
 		}
 	}
 }
 int main()
 {
-	setlocale(LC_ALL, "rus");
+	setlocale(LC_ALL, "RU_ru");
 
-	int number = 0;
-
-	std::cout << "Ââåäèòå ÷èñëî: ";
-	std::cin >> number;
-
-	bool number_is_natural = true;
-	
-	for (int i = 2; i <= sqrt(number); ++i)
-	{
-		if (number == 1) break;
-		if (i == number || i == 0 || i == 1) continue;
-
-		if (number % i == 0)
-		{
-			number_is_natural = false;
-			break;
-		}
-	}
-
-	if (number_is_natural && number != 1)
-	{
-		std::cout << "×èñëî ïðîñòîå" << std::endl;
-	}
-	else if (number == 1)
-	{
-		std::cout << "1 - íå ïðîñòîå è íå ñîñòàâíîå" << std::endl;
-	}
-	else
-	{
-		std::cout << "×èñëî ñîñòàâíîå" << std::endl;
-	}
+	load_interface();
 
 	return 0;
 }
