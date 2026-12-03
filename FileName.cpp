@@ -307,7 +307,7 @@ int main()
 {
 	setlocale(LC_ALL, "RU_ru");
 
-	load_interface();
+	load_interface(); //
 
 	return 0;
 }
