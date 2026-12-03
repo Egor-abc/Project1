@@ -142,7 +142,7 @@ void month_season()
 			break;
 	}
 }
-void guess_number()
+int guess_number()
 {
 	srand(time(NULL));
 
@@ -170,6 +170,8 @@ void guess_number()
 
 	std::cout << "Вы угадали, заняло " << attempts << " попыток" << std::endl;
 	std::cout << secret_number << std::endl;
+
+	return secret_number;
 }
 void number_digits_counter()
 {
@@ -188,12 +190,19 @@ void number_digits_counter()
 
 	std::cout << "Разрядов: " << digits_count << std::endl;
 }
-void count_factorial()
+void count_factorial(double default_number = {})
 {
 	double number = 0;
 
-	std::cout << "Введите число для факториала: ";
-	std::cin >> number;
+	if (!default_number)
+	{
+		std::cout << "Введите число для факториала: ";
+		std::cin >> number;
+	}
+	else
+	{
+		number = default_number;
+	}
 
 	double factorial = 1;
 
@@ -307,7 +316,53 @@ int main()
 {
 	setlocale(LC_ALL, "RU_ru");
 
-	load_interface(); //
+	int secret_number = guess_number();
+
+	int digits_sum = 0;
+	for (int i = 1; secret_number / i != 0; i *= 10)
+	{
+		digits_sum += (secret_number / i) % 10;
+	}
+	std::cout << "Сумма цифр числа " << secret_number << ": " << digits_sum << std::endl;
+
+	count_factorial(secret_number);
+
+	bool number_is_natural = true;
+
+	for (int i = 2; i <= sqrt(secret_number); ++i)
+	{
+		if (secret_number == 1) break;
+		if (i == secret_number || i == 0 || i == 1) continue;
+
+		if (secret_number % i == 0)
+		{
+			number_is_natural = false;
+			break;
+		}
+	}
+
+	if (number_is_natural && secret_number != 1)
+	{
+		std::cout << "Число простое" << std::endl;
+	}
+	else if (secret_number == 1)
+	{
+		std::cout << "1 - не простое и не составное" << std::endl;
+	}
+	else
+	{
+		std::cout << "Число составное. Его делители: " << std::endl;
+
+		for (int i = 2; i <= secret_number / 2; ++i)
+		{
+			if (i == secret_number || i == 0 || i == 1) continue;
+
+			if (secret_number % i == 0)
+			{
+				std::cout << "Делитель: " << i << std::endl;
+			}
+		}
+	}
 
 	return 0;
 }
