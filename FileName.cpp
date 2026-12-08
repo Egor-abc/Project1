@@ -1,6 +1,7 @@
 ﻿#include <cstdlib>
 #include <ctime>
 #include <iostream>
+#include <cmath>
 void swap_values()
 {
     int num1 = 0;
@@ -186,7 +187,7 @@ void is_number_normal()
 
     bool number_is_natural = true;
 
-    for (int i = 2; i <= sqrt(number); ++i)
+    for (int i = 2; i <= std::sqrt(number); ++i)
     {
         if (number == 1) break;
         if (i == number || i == 0 || i == 1) continue;
@@ -269,7 +270,7 @@ int main()
 
     bool number_is_natural = true;
 
-    for (int i = 2; i <= sqrt(secret_number); ++i)
+    for (int i = 2; i <= std::sqrt(secret_number); ++i)
     {
         if (secret_number == 1) break;
         if (i == secret_number || i == 0 || i == 1) continue;
