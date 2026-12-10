@@ -1,8 +1,8 @@
-﻿#include <cstdlib>
+﻿#include <cmath>
+#include <cstdlib>
 #include <ctime>
 #include <iostream>
 #include <string>
-#include <cmath>
 void swap_values()
 {
     int num1 = 0;
@@ -272,52 +272,15 @@ void number_guess_task()
 }
 void month_animal_and_color()
 {
-    const auto is_leap_year = [](int year) -> bool
-    {
-        return (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0);
-    };
+    constexpr auto is_leap_year = [](int year) -> bool
+    { return (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0); };
 
-    int days_in_months[13] =
-    {
-        0,
-        31,
-        28,
-        31,
-        30,
-        31,
-        30,
-        31,
-        31,
-        30,
-        31,
-        30,
-        31
-    };
+    int days_in_months[13] = {0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
 
-    std::string colors[5] =
-    {
-        "Зелёный",
-        "Красный",
-        "Жёлтый",
-        "Серый",
-        "Синий"
-    };
+    const std::string colors[5] = {"Зелёный", "Красный", "Жёлтый", "Серый", "Синий"};
 
-    std::string year_animals[12] =
-    {
-        "Крыса",
-        "Бык",
-        "Тигр",
-        "Кот (Кролик)",
-        "Дракон",
-        "Змея",
-        "Лошадь",
-        "Коза (Овца)",
-        "Обезьяна",
-        "Курица (Петух)",
-        "Собака",
-        "Свинья"
-    };
+    const std::string year_animals[12] = {"Крыса",  "Бык",         "Тигр",     "Кот (Кролик)",   "Дракон", "Змея",
+                                          "Лошадь", "Коза (Овца)", "Обезьяна", "Курица (Петух)", "Собака", "Свинья"};
 
     int year = 0;
 
@@ -335,8 +298,8 @@ void month_animal_and_color()
     int animal_index = (year - 4) % 12;
     if (animal_index < 0) animal_index += 12;
 
-    std::string color = colors[color_index];
-    std::string animal = year_animals[animal_index];
+    const std::string color = colors[color_index];
+    const std::string animal = year_animals[animal_index];
 
     std::cout << "Год " << year << " - " << color << " " << animal << std::endl;
 }
