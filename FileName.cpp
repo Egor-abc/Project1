@@ -396,9 +396,9 @@ int main()
 
     std::cout << "Число: " << number << "\n";
 
-    std::cout << "Число наоборот: " << last_digit << middle_digit << first_digit << "\n"; // задание а)
-    std::cout << "Среднее арифметическое его цифр: " << (first_digit + middle_digit + last_digit) / 3.0 << "\n"; // задание б)
-    std::cout << "Количество чётных цифр в числе: " << odd_number_counter << " из 3" << "\n"; // задание в)
+    std::cout << "Число наоборот: " << last_digit << middle_digit << first_digit << "\n"; // задание 1 а)
+    std::cout << "Среднее арифметическое его цифр: " << (first_digit + middle_digit + last_digit) / 3.0 << "\n"; // задание 1 б)
+    std::cout << "Количество чётных цифр в числе: " << odd_number_counter << " из 3" << "\n"; // задание 1 в)
 
     std::cout.flush();
 
@@ -409,7 +409,7 @@ int main()
         if (number == i) number_is_special_by_spelling = true;
     }
 
-    if (!number_is_special_by_spelling)
+    if (!number_is_special_by_spelling) // задание 2
     {
         switch (first_digit)
         {
@@ -474,7 +474,7 @@ int main()
 
     std::cout << "Простые числа в промежутке [2; " << number << "]: ";
 
-    for (int natural_number = 2; natural_number <= number; ++natural_number)
+    for (int natural_number = 2; natural_number <= number; ++natural_number) // задание 1
     {
         bool number_is_natural = true;
 
