@@ -272,7 +272,7 @@ void number_guess_task()
 }
 void month_animal_and_color()
 {
-    constexpr auto is_leap_year = [](int year) -> bool
+    const auto is_leap_year = [](int year) -> bool
     { return (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0); };
 
     int days_in_months[13] = {0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
@@ -346,7 +346,7 @@ void load_interface()
         std::cout << "9: Посчитать факториал числа" << "\n";
         std::cout << "10: Определить число простое или составное" << "\n";
         std::cout << "11: Задача с отгадыванием числа, факториалом и другими" << "\n";
-        std::cout << "12: Найти цвет и животного года" << "\n";
+        std::cout << "12: Найти цвет и животное у года" << "\n";
         std::cout << "13: Найти все числа Фибоначчи в отрезке" << "\n";
 
         std::cout.flush();
@@ -376,5 +376,122 @@ void load_interface()
 int main()
 {
     setlocale(LC_ALL, "RU_ru");
+
+    srand(time(NULL));
+
+    constexpr int min_number = 0;
+    constexpr int max_number = 999;
+    
+    const int number = rand() % (max_number - min_number + 1) + min_number;
+
+    const int first_digit = (number / 100) % 10;
+    const int middle_digit = (number / 10) % 10;
+    const int last_digit = number % 10;
+
+    int odd_number_counter = 0;
+
+    if (first_digit % 2 == 0) ++odd_number_counter;
+    if (middle_digit % 2 == 0) ++odd_number_counter;
+    if (last_digit % 2 == 0) ++odd_number_counter;
+
+    std::cout << "Число: " << number << "\n";
+
+    std::cout << "Число наоборот: " << last_digit << middle_digit << first_digit << "\n"; // задание а)
+    std::cout << "Среднее арифметическое его цифр: " << (first_digit + middle_digit + last_digit) / 3.0 << "\n"; // задание б)
+    std::cout << "Количество чётных цифр в числе: " << odd_number_counter << " из 3" << "\n"; // задание в)
+
+    std::cout.flush();
+
+    bool number_is_special_by_spelling = false;
+
+    for (int i = 11; i < 20; ++i)
+    {
+        if (number == i) number_is_special_by_spelling = true;
+    }
+
+    if (!number_is_special_by_spelling)
+    {
+        switch (first_digit)
+        {
+            case 1: std::cout << "Сто"; break;
+            case 2: std::cout << "Двести"; break;
+            case 3: std::cout << "Триста"; break;
+            case 4: std::cout << "Четыреста"; break;
+            case 5: std::cout << "Пятьсот"; break;
+            case 6: std::cout << "Шестсот"; break;
+            case 7: std::cout << "Семсот"; break;
+            case 8: std::cout << "Восемьсот"; break;
+            case 9: std::cout << "Девятьсот"; break;
+            default: break;
+        }
+        std::cout << " ";
+        switch (middle_digit)
+        {
+            case 1: std::cout << "Десять"; break;
+            case 2: std::cout << "Двадцать"; break;
+            case 3: std::cout << "Тридцать"; break;
+            case 4: std::cout << "Сорок"; break;
+            case 5: std::cout << "Пятьдесят"; break;
+            case 6: std::cout << "Шестдесят"; break;
+            case 7: std::cout << "Семьдесят"; break;
+            case 8: std::cout << "Восемдесят"; break;
+            case 9: std::cout << "Девяносто"; break;
+            default: break;
+        }
+        if (middle_digit != 0) std::cout << " ";
+        switch (last_digit)
+        {
+            case 1: std::cout << "Один"; break;
+            case 2: std::cout << "Два"; break;
+            case 3: std::cout << "Три"; break;
+            case 4: std::cout << "Четыре"; break;
+            case 5: std::cout << "Пять"; break;
+            case 6: std::cout << "Шесть"; break;
+            case 7: std::cout << "Семь"; break;
+            case 8: std::cout << "Восемь"; break;
+            case 9: std::cout << "Девять"; break;
+            default: break;
+        }
+        std::cout << std::endl;
+    }
+    else
+    {
+        switch (number)
+        {
+            case 11: std::cout << "Одиннадцать"; break;
+            case 12: std::cout << "Двенадцать"; break;
+            case 13: std::cout << "Тринадцать"; break;
+            case 14: std::cout << "Четырнадцать"; break;
+            case 15: std::cout << "Пятнадцать"; break;
+            case 16: std::cout << "Шестнадцать"; break;
+            case 17: std::cout << "Семнадцать"; break;
+            case 18: std::cout << "Восемнадцать"; break;
+            case 19: std::cout << "Девятнадцать"; break;
+            default: break;
+        }
+        std::cout << std::endl;
+    }
+
+    std::cout << "Простые числа в промежутке [2; " << number << "]: ";
+
+    for (int natural_number = 2; natural_number <= number; ++natural_number)
+    {
+        bool number_is_natural = true;
+
+        for (int j = 0; j <= std::sqrt(natural_number); ++j)
+        {
+            if (natural_number == 1) break;
+            if (natural_number == j || j == 0 || j == 1) continue;
+
+            if (natural_number % j == 0)
+            {
+                number_is_natural = false;
+                break;
+            }
+        }
+
+        if (number_is_natural) std::cout << natural_number << " ";
+    }
+
     return 0;
 }
